@@ -1,0 +1,5 @@
+........................................................................ [ 70%]
+..............................                                           [100%]
+- generated xml file: G:\Download\testSoftware\Lab04\stlab04_assignment\reports\v2\junit.xml -
+- Generated html report: file:///G:/Download/testSoftware/Lab04/stlab04_assignment/reports/v2/pytest_report.html -
+102 passed in 1.13s

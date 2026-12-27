@@ -1,0 +1,45 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.synctex(busy)
+*.toc
+*.fls
+*.fdb_latexmk
+
+# Python & pytest cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary, backup & extracted files
+scratch/
+copy/
+~$*
+* - Copy.*
+*.zip
+assignment_extracted.txt
+instruction_extracted.txt
+*.docx
+
+
+# Environment & credentials
+.env
+.env.*
+*.key
+*.pem
+
+# Exclude LaTeX source folder and unfinished PDF until finalized
+Tex/
+*.pdf
+STLab04/
